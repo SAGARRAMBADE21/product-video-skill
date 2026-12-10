@@ -1,0 +1,8 @@
+{
+  "name": "product-video-skill",
+  "private": true,
+  "description": "Narrated, sharp, real-UI product videos for any web product",
+  "dependencies": {
+    "puppeteer-core": "^23.0.0"
+  }
+}

@@ -1,0 +1,11 @@
+{
+ "s00": "Put your app online with Acme. Every change you push goes live.",
+ "s01": "Acme takes your code, builds it, and serves it on its own URL.",
+ "s02": "Before you start, you need an account, your code, and the port your app listens on.",
+ "s03": "Click New project and pick a template.",
+ "s04": "Give your project a name, and choose a size.",
+ "s05": "Set the port. It must match the port in your Dockerfile.",
+ "s06": "Click Create. In a moment, the status turns Live.",
+ "s07": "Click the URL, and there's your app.",
+ "s08": "That's it. Push, and you're live."
+}
