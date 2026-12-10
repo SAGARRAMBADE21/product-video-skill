@@ -6,7 +6,7 @@
 const tryReq = p => { try { return require(p); } catch { return null; } };
 const puppeteer = tryReq(process.env.PUPPETEER || 'puppeteer-core') || tryReq('puppeteer')
 ;
-if (!puppeteer) { console.error('puppeteer-core not found: run npm install in the skill folder, or set PUPPETEER'); process.exit(1); }
+if (!puppeteer) { console.error('puppeteer-core not found: run "npm install puppeteer-core" in the skill folder, or set PUPPETEER'); process.exit(1); }
 const fs = require('fs'); const { execSync } = require('child_process');
 (async () => {
   const [pageName, ...ts] = process.argv.slice(2);

@@ -27,9 +27,8 @@ MP4 + WebM. This folder is the full toolkit, and also a Claude skill (`SKILL.md`
 ## Setup
 
 ```
-cd <skill-folder>
-npm install          # puppeteer-core (uses your installed Chrome)
-pip install -r requirements.txt
+npm install puppeteer-core                      # in this folder; uses your installed Chrome
+pip install edge-tts imageio-ffmpeg numpy pillow
 ```
 
 Needs Google Chrome at `C:/Program Files/Google/Chrome/Application/chrome.exe` (or set `CHROME`).
